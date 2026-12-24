@@ -2,7 +2,7 @@
 
 A Verilog-based DMA controller implementation featuring Basic DMA, Burst DMA, and FIFO-Based DMA architectures, with functional simulation, performance comparison, synthesis analysis, and physical-design implementation using open-source EDA tools.
 
-![Project Banner](images/ppa_dashboard.png)
+![FIFO-Based DMA Controller - PPA Dashboard](results/physical_design/reports/ppa_dashboard.png)
 
 ## Overview
 
