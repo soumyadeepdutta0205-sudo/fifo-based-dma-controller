@@ -1,0 +1,7 @@
+Metric,Value,Unit,Notes
+Standard-cell area,7772,um^2,Previously reported OpenROAD area; verify design stage
+Core utilization,47,%,Recorded in dse_floorplan_results.txt
+Worst setup slack,5.8,ns,Existing report; preliminary timing
+Worst hold slack,0.43,ns,Existing report; preliminary timing
+Total negative slack,0.0,ns,Existing TNS report
+DRC violations,49,count,Existing DRC report; not DRC-clean

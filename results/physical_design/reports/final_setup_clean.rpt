@@ -1,0 +1,37 @@
+Startpoint: _1128_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _1146_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+            0.000    0.000    0.000   clock clk (rise edge)
+                     0.000    0.000   clock network delay (ideal)
+            0.000    0.000    0.000 ^ _1128_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.013    0.126    0.364    0.364 ^ _1128_/Q (sky130_fd_sc_hd__dfrtp_1)
+            0.126    0.000    0.364 ^ _0518_/C (sky130_fd_sc_hd__or3_1)
+   0.010    0.101    0.163    0.527 ^ _0518_/X (sky130_fd_sc_hd__or3_1)
+            0.101    0.000    0.527 ^ _0520_/C (sky130_fd_sc_hd__or4_1)
+   0.005    0.060    0.130    0.657 ^ _0520_/X (sky130_fd_sc_hd__or4_1)
+            0.060    0.000    0.657 ^ _0526_/B (sky130_fd_sc_hd__nand3_1)
+   0.041    0.405    0.336    0.993 v _0526_/Y (sky130_fd_sc_hd__nand3_1)
+            0.405    0.000    0.993 v _0596_/B (sky130_fd_sc_hd__nor3b_1)
+   0.115    3.341    2.669    3.662 ^ _0596_/Y (sky130_fd_sc_hd__nor3b_1)
+            3.341    0.000    3.662 ^ _0628_/S (sky130_fd_sc_hd__mux2_1)
+   0.002    0.053    0.406    4.067 v _0628_/X (sky130_fd_sc_hd__mux2_1)
+            0.053    0.000    4.067 v _1146_/D (sky130_fd_sc_hd__dfrtp_1)
+                              4.067   data arrival time
+
+            0.000   10.000   10.000   clock clk (rise edge)
+                     0.000   10.000   clock network delay (ideal)
+                     0.000   10.000   clock reconvergence pessimism
+                             10.000 ^ _1146_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                    -0.128    9.872   library setup time
+                              9.872   data required time
+---------------------------------------------------------------------------
+                              9.872   data required time
+                             -4.067   data arrival time
+---------------------------------------------------------------------------
+                              5.804   slack (MET)
+
+
